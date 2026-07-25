@@ -1,25 +1,6 @@
 import streamlit as st
-#import pandas as pd
-#import joblib
-import os
-
-
-# 1. Force download/verify the model BEFORE importing utils
-try:
-    import en_core_web_sm
-) except ImportError:
-    os.system("python -m spacy download en_core_web_sm")
-
-# 2. Now it is safe to import your utilities
-from utils import preprocessor
 import pandas as pd
 import joblib
-
-def run():
-    model = joblib.load('model.joblib')
-
-
-from utils import preprocessor
 
 def run():
     model = joblib.load('model.joblib')
